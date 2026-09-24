@@ -17,8 +17,9 @@ AddressDictionary/louds/
   [XXXX]N.loudstxt3               エントリ本体
 ```
 
-`AddressDictionary/` は `/usr/share/hazkey/AddressDictionary` にインストールされます。
+`AddressDictionary/` は `/usr/share/hazkey-community/AddressDictionary` にインストールされます。
 環境変数 `HAZKEY_ADDRESS_DICTIONARY` で別のディレクトリを指定できます。
+(指定した場合はその値だけを使い、実在するディレクトリでなければ住所辞書を無効にします)
 
 ## 収録基準
 
