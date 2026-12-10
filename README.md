@@ -12,7 +12,7 @@ hazkey-community-serverは、この辞書を、AzooKeyKanaKanjiConverterの**読
 hazkey-address-dictionary/
 ├── README.md                        # 本ファイル
 ├── data/
-│   └── address_entries.tsv          # ソース (読み<TAB>表記、カタカナ、47,934件)
+│   └── address_entries.tsv          # ソース (読み<TAB>表記、カタカナ、48,012件)
 ├── scripts/
 │   ├── build_postal_codes.py        # 郵便番号辞書の生成スクリプト
 │   └── test_build_postal_codes.py   # 生成スクリプトのテスト (python3 -m unittest)
@@ -41,6 +41,7 @@ hazkey-address-dictionary/
 
 選別に使用する変換エンジン (システム辞書のみ) は、  
 `presire/AzooKeyKanaKanjiConverter@ac4817c` + `azooKey_dictionary_storage@4d41852`です。  
+(追加した難読地名78件は`presire/AzooKeyKanaKanjiConverter@b603d7f` + `azooKey_dictionary_storage@b96b783`で同じ基準により選別)  
 
 各エントリはCID `地名一般 = 1293` (`lcid = rcid = 1293`)、MID `一般 = 501`、スコア `-15.5` を持ちます。  
 (`DicdataStore.threshold = -17`を下回らせない)  
